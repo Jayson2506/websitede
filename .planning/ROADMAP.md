@@ -49,7 +49,7 @@ Plans:
 **UI hint**: yes
 
 Plans:
-- [ ] 02-01-PLAN.md — Create Nav and Hero components (sticky nav, animated hero entrance, CTA)
+- [x] 02-01-PLAN.md — Create Nav and Hero components (sticky nav, animated hero entrance, CTA)
 - [ ] 02-02-PLAN.md — Wire components into page shell with smooth scrolling and visual verification
 
 ### Phase 3: Services & Process
@@ -112,7 +112,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Project Foundation | 3/3 | Complete | - |
-| 2. Hero & Navigation | 0/2 | Planned | - |
+| 2. Hero & Navigation | 1/2 | In Progress | - |
 | 3. Services & Process | 0/3 | Not started | - |
 | 4. About, CTA & Contact | 0/3 | Not started | - |
 | 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
