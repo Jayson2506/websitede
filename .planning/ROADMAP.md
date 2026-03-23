@@ -102,6 +102,18 @@ Plans:
 - [x] 05-02-PLAN.md — Responsive audit and fixes across all components at 375px, 768px, 1440px
 - [ ] 05-03-PLAN.md — Section-by-section copy review with user approval and final build verification
 
+### Phase 6: Pre-Launch Readiness
+**Goal**: The site is shippable — contact form routes to a real Formspree endpoint, responsive layout is browser-verified at all breakpoints, and Lighthouse performance score is measured
+**Depends on**: Phase 5
+**Requirements**: CONV-02
+**Gap Closure**: Closes gaps from v1.0-MILESTONE-AUDIT.md (CONV-02 partial, form submission flow broken, pre-launch verification items)
+**Success Criteria** (what must be TRUE):
+  1. ContactForm.tsx reads Formspree form ID from `NEXT_PUBLIC_FORMSPREE_ID` env var — no hardcoded placeholder
+  2. `.env.local.example` exists with `NEXT_PUBLIC_FORMSPREE_ID=YOUR_FORM_ID` and setup instructions
+  3. Browser visual check at 375px, 768px, and 1440px passes (no layout breaks, overflow, or clipping)
+  4. Lighthouse performance score measured and documented (target: 90+)
+**Plans**: TBD
+
 ## Progress
 
 **Execution Order:**
@@ -114,3 +126,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | 3. Services & Process | 2/2 | Complete   | 2026-03-23 |
 | 4. About, CTA & Contact | 0/2 | Planned    |  |
 | 5. Copy, Responsiveness & Performance | 1/3 | In Progress|  |
+| 6. Pre-Launch Readiness | 0/TBD | Planned | |
