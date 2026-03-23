@@ -95,12 +95,12 @@ Plans:
   2. Site renders cleanly on mobile (375px), tablet (768px), and desktop (1440px) viewports
   3. Page has proper title, meta description, and OG image tags for social sharing
   4. Lighthouse performance score is 90+ with lazy-loaded images and lightweight animation bundle
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 05-01: TBD
-- [ ] 05-02: TBD
-- [ ] 05-03: TBD
+- [ ] 05-01-PLAN.md — SEO metadata (OG, Twitter, canonical, robots.txt, sitemap.xml) and AnimatedSection reduced motion fix
+- [ ] 05-02-PLAN.md — Responsive audit and fixes across all components at 375px, 768px, 1440px
+- [ ] 05-03-PLAN.md — Section-by-section copy review with user approval and final build verification
 
 ## Progress
 
