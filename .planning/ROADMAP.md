@@ -45,13 +45,12 @@ Plans:
   2. Headline and CTA animate in on page load (entrance animation)
   3. Sticky navigation bar remains visible while scrolling and clicking a nav link smooth-scrolls to the target section
   4. "Book a Call" CTA button is visually prominent and appears in the hero section
-**Plans**: TBD
+**Plans**: 2 plans
 **UI hint**: yes
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
-- [ ] 02-03: TBD
+- [ ] 02-01-PLAN.md — Create Nav and Hero components (sticky nav, animated hero entrance, CTA)
+- [ ] 02-02-PLAN.md — Wire components into page shell with smooth scrolling and visual verification
 
 ### Phase 3: Services & Process
 **Goal**: Visitors can browse Velqor's three service offerings and understand the engagement process through animated, visually distinct sections
@@ -112,8 +111,8 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Project Foundation | 0/3 | Planned | - |
-| 2. Hero & Navigation | 0/3 | Not started | - |
+| 1. Project Foundation | 3/3 | Complete | - |
+| 2. Hero & Navigation | 0/2 | Planned | - |
 | 3. Services & Process | 0/3 | Not started | - |
 | 4. About, CTA & Contact | 0/3 | Not started | - |
 | 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
