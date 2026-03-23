@@ -62,13 +62,12 @@ Plans:
   3. Service and process cards animate in sequentially (staggered) as user scrolls into view
   4. Cards lift on hover and buttons glow on hover
   5. All scroll-triggered reveal animations fire once when elements enter the viewport
-**Plans**: TBD
+**Plans**: 2 plans
 **UI hint**: yes
 
 Plans:
-- [ ] 03-01: TBD
-- [ ] 03-02: TBD
-- [ ] 03-03: TBD
+- [ ] 03-01-PLAN.md — Services section with 3 animated cards, inline SVG icons, and hover effects
+- [ ] 03-02-PLAN.md — How It Works section with 4 process steps, connectors, and page wiring
 
 ### Phase 4: About, CTA & Contact
 **Goal**: Visitors can learn about Velqor, reach a final conversion prompt, and submit an inquiry through a working contact form
@@ -113,6 +112,6 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 |-------|----------------|--------|-----------|
 | 1. Project Foundation | 3/3 | Complete | - |
 | 2. Hero & Navigation | 2/2 | Complete | 2026-03-23 |
-| 3. Services & Process | 0/3 | Not started | - |
+| 3. Services & Process | 0/2 | Not started | - |
 | 4. About, CTA & Contact | 0/3 | Not started | - |
 | 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
