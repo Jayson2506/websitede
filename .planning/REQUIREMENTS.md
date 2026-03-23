@@ -7,8 +7,8 @@
 
 ### Foundation
 
-- [ ] **FOUND-01**: Next.js 15 project scaffolded with TypeScript and App Router
-- [ ] **FOUND-02**: Tailwind CSS v4 configured with dark theme CSS variables (palette, typography scale)
+- [x] **FOUND-01**: Next.js 15 project scaffolded with TypeScript and App Router
+- [x] **FOUND-02**: Tailwind CSS v4 configured with dark theme CSS variables (palette, typography scale)
 - [ ] **FOUND-03**: Framer Motion installed and configured for scroll animations
 - [ ] **FOUND-04**: Sticky navigation bar with smooth scroll to page sections
 
@@ -75,8 +75,8 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FOUND-01 | Phase 1 | Pending |
-| FOUND-02 | Phase 1 | Pending |
+| FOUND-01 | Phase 1 | Complete |
+| FOUND-02 | Phase 1 | Complete |
 | FOUND-03 | Phase 1 | Pending |
 | FOUND-04 | Phase 2 | Pending |
 | SECT-01 | Phase 2 | Pending |
