@@ -16,7 +16,7 @@
 
 - [ ] **SECT-01**: Hero section — bold headline, subheadline, and primary "Book a Call" CTA
 - [x] **SECT-02**: Services section — three cards: Workflow Automation, AI Chatbots & Agents, Data & Reporting
-- [ ] **SECT-03**: How It Works section — step-by-step process showing how Velqor delivers automation
+- [x] **SECT-03**: How It Works section — step-by-step process showing how Velqor delivers automation
 - [ ] **SECT-04**: About section — Velqor story, mission, and who we are
 - [ ] **SECT-05**: Final CTA section — repeated call-to-action at bottom of page
 - [ ] **SECT-06**: Footer — company name, navigation links, copyright
@@ -81,7 +81,7 @@
 | FOUND-04 | Phase 2 | Pending |
 | SECT-01 | Phase 2 | Pending |
 | SECT-02 | Phase 3 | Complete |
-| SECT-03 | Phase 3 | Pending |
+| SECT-03 | Phase 3 | Complete |
 | SECT-04 | Phase 4 | Pending |
 | SECT-05 | Phase 4 | Pending |
 | SECT-06 | Phase 4 | Pending |
