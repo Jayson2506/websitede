@@ -1,41 +1,27 @@
-import { AnimatedSection } from "@/components/ui/AnimatedSection";
+import { Hero } from "@/components/Hero";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      {/* Above the fold -- proves dark theme tokens work */}
-      <div className="flex flex-col items-center justify-center h-screen gap-4">
-        <h1 className="text-5xl font-bold text-accent-light">
-          Velqor Solutions
-        </h1>
-        <p className="text-lg text-muted">
-          Foundation verified — scroll down to test animation
-        </p>
-        <div className="w-16 h-px bg-accent mt-8" />
-      </div>
+    <main>
+      <Hero />
 
-      {/* Below the fold -- proves AnimatedSection works */}
-      <AnimatedSection className="flex flex-col items-center justify-center h-screen gap-6">
-        <h2 className="text-3xl font-semibold">
-          This section faded up on scroll
-        </h2>
-        <p className="text-muted max-w-md text-center">
-          If you can see this with a smooth fade-up animation, AnimatedSection is working correctly.
-        </p>
-      </AnimatedSection>
+      {/* Section stubs -- targets for nav smooth scroll links */}
+      {/* These will be replaced with real content in Phases 3-4 */}
+      <section id="services" className="min-h-screen flex items-center justify-center">
+        <p className="text-muted text-lg">Services section — Phase 3</p>
+      </section>
 
-      {/* Staggered animation test */}
-      <div className="flex flex-col items-center justify-center min-h-screen gap-8 py-20">
-        <AnimatedSection delay={0}>
-          <p className="text-xl text-accent-light">First item (no delay)</p>
-        </AnimatedSection>
-        <AnimatedSection delay={0.2}>
-          <p className="text-xl text-accent">Second item (0.2s delay)</p>
-        </AnimatedSection>
-        <AnimatedSection delay={0.4}>
-          <p className="text-xl text-foreground">Third item (0.4s delay)</p>
-        </AnimatedSection>
-      </div>
+      <section id="process" className="min-h-screen flex items-center justify-center">
+        <p className="text-muted text-lg">Process section — Phase 3</p>
+      </section>
+
+      <section id="about" className="min-h-screen flex items-center justify-center">
+        <p className="text-muted text-lg">About section — Phase 4</p>
+      </section>
+
+      <section id="contact" className="min-h-screen flex items-center justify-center">
+        <p className="text-muted text-lg">Contact section — Phase 4</p>
+      </section>
     </main>
   );
 }
