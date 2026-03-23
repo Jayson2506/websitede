@@ -112,5 +112,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | 1. Project Foundation | 3/3 | Complete | - |
 | 2. Hero & Navigation | 2/2 | Complete | 2026-03-23 |
 | 3. Services & Process | 2/2 | Complete   | 2026-03-23 |
-| 4. About, CTA & Contact | 0/2 | Not started | - |
+| 4. About, CTA & Contact | 0/2 | Planned    |  |
 | 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
