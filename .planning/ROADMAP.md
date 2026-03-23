@@ -13,7 +13,7 @@ This roadmap delivers a cinematic, dark-themed Next.js 15 marketing site for Vel
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [ ] **Phase 1: Project Foundation** - Next.js 15 scaffold with Tailwind dark theme and Framer Motion configured
-- [ ] **Phase 2: Hero & Navigation** - Hero section with entrance animation, sticky nav, smooth scrolling, and primary CTA
+- [x] **Phase 2: Hero & Navigation** - Hero section with entrance animation, sticky nav, smooth scrolling, and primary CTA
 - [ ] **Phase 3: Services & Process** - Services cards and How It Works section with scroll-triggered and staggered animations
 - [ ] **Phase 4: About, CTA & Contact** - About section, final CTA, footer, and working contact form
 - [ ] **Phase 5: Copy, Responsiveness & Performance** - Production-quality copy, full responsiveness, SEO meta, and performance optimization
@@ -50,7 +50,7 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md — Create Nav and Hero components (sticky nav, animated hero entrance, CTA)
-- [ ] 02-02-PLAN.md — Wire components into page shell with smooth scrolling and visual verification
+- [x] 02-02-PLAN.md — Wire components into page shell with smooth scrolling and visual verification
 
 ### Phase 3: Services & Process
 **Goal**: Visitors can browse Velqor's three service offerings and understand the engagement process through animated, visually distinct sections
@@ -112,7 +112,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Project Foundation | 3/3 | Complete | - |
-| 2. Hero & Navigation | 1/2 | In Progress | - |
+| 2. Hero & Navigation | 2/2 | Complete | 2026-03-23 |
 | 3. Services & Process | 0/3 | Not started | - |
 | 4. About, CTA & Contact | 0/3 | Not started | - |
 | 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
