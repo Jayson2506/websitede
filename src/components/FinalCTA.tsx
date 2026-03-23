@@ -19,15 +19,15 @@ export function FinalCTA() {
         {/* Headline */}
         <AnimatedSection delay={0} direction="up">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground">
-            Ready to Automate?
+            Stop Losing Hours to Manual Work.
           </h2>
         </AnimatedSection>
 
         {/* Subline */}
         <AnimatedSection delay={0.15} direction="up">
           <p className="text-base text-muted max-w-2xl mx-auto mt-4">
-            Stop losing hours to manual work. Let us build the systems that
-            scale your business while you focus on what matters.
+            Let us build the systems that eliminate the grind and scale your
+            business. Book a free discovery call to get started.
           </p>
         </AnimatedSection>
 

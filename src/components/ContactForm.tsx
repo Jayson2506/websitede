@@ -69,7 +69,8 @@ export function ContactForm() {
             Start a Conversation
           </h2>
           <p className="text-base text-muted text-center mt-4 max-w-2xl mx-auto">
-            Tell us about your project and we&apos;ll get back to you within 24 hours.
+            Tell us about your project and we&apos;ll respond within 24 hours with a
+            plan to move forward.
           </p>
         </AnimatedSection>
 

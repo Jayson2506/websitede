@@ -77,7 +77,7 @@ const services: ServiceCard[] = [
     icon: <GearIcon className="text-accent-light" />,
     title: "Workflow Automation",
     description:
-      "We eliminate the repetitive manual work that drains your team's time — connecting your tools, triggering actions automatically, and removing the bottlenecks that slow your business down. Free your people to focus on high-value work instead of copy-paste tasks.",
+      "We eliminate the repetitive manual work that drains your team's time — connecting your tools, triggering actions automatically, and removing the bottlenecks that slow your business down. Free your people to focus on the work that actually moves the business forward.",
   },
   {
     icon: <ChatBubbleIcon className="text-accent-light" />,
@@ -117,8 +117,8 @@ export function Services() {
         {/* Subheading */}
         <AnimatedSection delay={0} direction="up">
           <p className="text-base text-muted text-center mt-4 max-w-2xl mx-auto">
-            We design and deliver AI-powered systems that save time, reduce
-            errors, and unlock growth.
+            We design and deliver AI-powered systems that eliminate manual work,
+            reduce errors, and help your business scale.
           </p>
         </AnimatedSection>
 

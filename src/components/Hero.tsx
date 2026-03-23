@@ -42,8 +42,9 @@ export function Hero() {
         {/* Subheadline */}
         <AnimatedSection delay={0.3} direction="up">
           <p className="text-base text-muted max-w-2xl mt-6">
-            We help business owners eliminate repetitive tasks and unlock growth
-            with custom AI workflows, chatbots, and reporting automation.
+            We help business owners eliminate repetitive tasks and scale faster
+            with custom AI workflows, intelligent chatbots, and automated
+            reporting.
           </p>
         </AnimatedSection>
 

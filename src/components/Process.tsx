@@ -52,14 +52,15 @@ export function Process() {
         {/* Section heading */}
         <AnimatedSection delay={0} direction="up">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground text-center mt-4">
-            How We Deliver
+            From Discovery to Launch
           </h2>
         </AnimatedSection>
 
         {/* Subheading */}
         <AnimatedSection delay={0} direction="up">
           <p className="text-base text-muted text-center mt-4 max-w-2xl mx-auto">
-            A proven four-step process from discovery to launch.
+            A structured four-step process designed to get your automation live,
+            tested, and performing — without surprises.
           </p>
         </AnimatedSection>
 
