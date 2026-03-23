@@ -29,12 +29,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Tailwind utility classes render correctly using CSS-first config with custom dark palette variables
   3. A test Framer Motion animation (fade-in on load) works without hydration errors
   4. AnimatedSection reusable wrapper component exists and triggers animation on scroll into view
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
-- [ ] 01-03: TBD
+- [ ] 01-01-PLAN.md — Scaffold Next.js, upgrade Tailwind v4, dark theme tokens, cn() utility
+- [ ] 01-02-PLAN.md — AnimatedSection component and verification test page
+- [ ] 01-03-PLAN.md — Visual verification of all 4 success criteria
 
 ### Phase 2: Hero & Navigation
 **Goal**: Visitors land on a compelling hero section with animated headline, working navigation, and a clear "Book a Call" CTA
@@ -112,7 +112,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Project Foundation | 0/3 | Not started | - |
+| 1. Project Foundation | 0/3 | Planned | - |
 | 2. Hero & Navigation | 0/3 | Not started | - |
 | 3. Services & Process | 0/3 | Not started | - |
 | 4. About, CTA & Contact | 0/3 | Not started | - |
