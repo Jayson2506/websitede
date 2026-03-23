@@ -1,22 +1,23 @@
 import { Hero } from "@/components/Hero";
 import { Services } from "@/components/Services";
 import { Process } from "@/components/Process";
+import { About } from "@/components/About";
+import { FinalCTA } from "@/components/FinalCTA";
+import { ContactForm } from "@/components/ContactForm";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main>
-      <Hero />
-      <Services />
-      <Process />
-
-      {/* Section stubs -- Phase 4 */}
-      <section id="about" className="min-h-screen flex items-center justify-center">
-        <p className="text-muted text-lg">About section — Phase 4</p>
-      </section>
-
-      <section id="contact" className="min-h-screen flex items-center justify-center">
-        <p className="text-muted text-lg">Contact section — Phase 4</p>
-      </section>
-    </main>
+    <>
+      <main>
+        <Hero />
+        <Services />
+        <Process />
+        <About />
+        <FinalCTA />
+        <ContactForm />
+      </main>
+      <Footer />
+    </>
   );
 }
