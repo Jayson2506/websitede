@@ -32,7 +32,7 @@
 ### Conversion
 
 - [x] **CONV-01**: Contact form with name, email, and message fields
-- [ ] **CONV-02**: Form submission sends inquiry (email via mailto or simple form service)
+- [x] **CONV-02**: Form submission sends inquiry (email via mailto or simple form service)
 - [ ] **CONV-03**: Clear CTA handling — primary "Book a Call" button visible in hero, after services, and in final CTA section
 
 ### Polish
@@ -91,7 +91,7 @@
 | ANIM-04 | Phase 3 | Complete |
 | ANIM-05 | Phase 2 | Pending |
 | CONV-01 | Phase 4 | Complete |
-| CONV-02 | Phase 6 | Pending |
+| CONV-02 | Phase 6 | Complete |
 | CONV-03 | Phase 2 | Pending |
 | POLS-01 | Phase 5 | Pending |
 | POLS-02 | Phase 5 | Complete |
