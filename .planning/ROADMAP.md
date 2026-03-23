@@ -115,8 +115,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 06-01-PLAN.md — Wire Formspree env var into ContactForm.tsx, create .env.local.example, update .gitignore
-- [ ] 06-02-PLAN.md — Lighthouse performance audit and responsive visual verification checkpoint
+- [x] 06-01-PLAN.md — Wire Formspree env var into ContactForm.tsx, create .env.local.example, update .gitignore
+- [x] 06-02-PLAN.md — Lighthouse performance audit and responsive visual verification checkpoint
 
 ## Progress
 
@@ -130,4 +130,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 | 3. Services & Process | 2/2 | Complete   | 2026-03-23 |
 | 4. About, CTA & Contact | 0/2 | Planned    |  |
 | 5. Copy, Responsiveness & Performance | 1/3 | In Progress|  |
-| 6. Pre-Launch Readiness | 0/2 | Planned | |
+| 6. Pre-Launch Readiness | 2/2 | Complete | 2026-03-24 |
