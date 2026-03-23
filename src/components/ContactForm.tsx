@@ -39,8 +39,7 @@ export function ContactForm() {
 
     setStatus("submitting");
     try {
-      // TODO: Replace YOUR_FORM_ID with your Formspree form ID
-      const response = await fetch("https://formspree.io/f/YOUR_FORM_ID", {
+      const response = await fetch(`https://formspree.io/f/${process.env.NEXT_PUBLIC_FORMSPREE_ID}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
