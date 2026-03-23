@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors -- per D-01 (background), D-02 (accent), D-03 (CSS custom properties) */
+  --color-background: #0d0d0d;
+  --color-foreground: #e5e5e5;
+  --color-muted: #a3a3a3;
+  --color-accent: #7c3aed;
+  --color-accent-light: #a78bfa;
+  --color-border: #262626;
+
+  /* Typography -- per D-04 (Geist font) */
+  --font-sans: var(--font-geist-sans);
+}
+
+/* Apply dark background globally */
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
