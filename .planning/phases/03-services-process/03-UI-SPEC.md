@@ -25,6 +25,12 @@ created: 2026-03-23
 
 ---
 
+## Primary Focal Point
+
+Primary focal point: Services section heading ("What We Build") — Display size (36px mobile / 48px desktop), center-aligned, first element in viewport after the hero section. This is the anchor that draws the eye and establishes the section's purpose before cards enter the viewport via staggered animation.
+
+---
+
 ## Spacing Scale
 
 Declared values (must be multiples of 4):
@@ -48,11 +54,11 @@ Exceptions: none
 | Role | Size | Weight | Line Height | Phase 3 Usage |
 |------|------|--------|-------------|---------------|
 | Body | 16px (text-base) | 400 (normal) | 1.5 | Service card descriptions, How It Works step descriptions |
-| Label | 14px (text-sm) | 600 (semibold) | 1.4 | Section eyebrow labels (e.g., "OUR SERVICES", "HOW IT WORKS"), step numbers |
+| Label | 14px (text-sm) | 700 (bold) | 1.4 | Section eyebrow labels (e.g., "OUR SERVICES", "HOW IT WORKS"), step numbers. Styled with `letter-spacing: 0.1em` + `text-transform: uppercase` for visual distinctiveness. |
 | Heading | 20px (text-xl) | 700 (bold) | 1.3 | Service card titles, How It Works step names |
 | Display | 36px (text-4xl) on mobile, 48px (text-5xl) on desktop | 700 (bold) | 1.2 | Section headings ("What We Build", "How We Deliver") |
 
-Note: Only 2 weights used across the phase -- 400 (body, descriptions) and 700 (headings, titles). The 600 weight on labels is an exception for the eyebrow label style only.
+Only 2 weights used: 400 (body) and 700 (all headings, titles, and eyebrow labels).
 
 ---
 
@@ -112,7 +118,7 @@ Content per card:
 | Property | Value |
 |----------|-------|
 | Layout | Horizontal 4-column row (desktop), vertical stack (mobile) |
-| Step number | text-sm font-semibold, `text-accent-light`, displayed as "01", "02", "03", "04" |
+| Step number | text-sm font-bold tracking-widest uppercase, `text-accent-light`, displayed as "01", "02", "03", "04" |
 | Step name | text-xl font-bold, `text-foreground` |
 | Step description | text-base font-normal, `text-muted`, 1-2 sentences |
 | Number-to-name gap | 8px (sm) |
