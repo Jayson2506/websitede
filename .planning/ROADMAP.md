@@ -99,7 +99,7 @@ Plans:
 
 Plans:
 - [ ] 05-01-PLAN.md — SEO metadata (OG, Twitter, canonical, robots.txt, sitemap.xml) and AnimatedSection reduced motion fix
-- [ ] 05-02-PLAN.md — Responsive audit and fixes across all components at 375px, 768px, 1440px
+- [x] 05-02-PLAN.md — Responsive audit and fixes across all components at 375px, 768px, 1440px
 - [ ] 05-03-PLAN.md — Section-by-section copy review with user approval and final build verification
 
 ## Progress
@@ -113,4 +113,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | 2. Hero & Navigation | 2/2 | Complete | 2026-03-23 |
 | 3. Services & Process | 2/2 | Complete   | 2026-03-23 |
 | 4. About, CTA & Contact | 0/2 | Planned    |  |
-| 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
+| 5. Copy, Responsiveness & Performance | 1/3 | In Progress|  |
