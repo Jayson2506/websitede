@@ -15,7 +15,7 @@
 ### Sections
 
 - [ ] **SECT-01**: Hero section — bold headline, subheadline, and primary "Book a Call" CTA
-- [ ] **SECT-02**: Services section — three cards: Workflow Automation, AI Chatbots & Agents, Data & Reporting
+- [x] **SECT-02**: Services section — three cards: Workflow Automation, AI Chatbots & Agents, Data & Reporting
 - [ ] **SECT-03**: How It Works section — step-by-step process showing how Velqor delivers automation
 - [ ] **SECT-04**: About section — Velqor story, mission, and who we are
 - [ ] **SECT-05**: Final CTA section — repeated call-to-action at bottom of page
@@ -24,9 +24,9 @@
 ### Animations
 
 - [ ] **ANIM-01**: Hero entrance animation — headline and CTA animate on page load
-- [ ] **ANIM-02**: Scroll-triggered reveals — elements animate in as user scrolls down
-- [ ] **ANIM-03**: Staggered card animations — service/process cards appear sequentially
-- [ ] **ANIM-04**: Hover effects — cards lift, buttons glow on hover
+- [x] **ANIM-02**: Scroll-triggered reveals — elements animate in as user scrolls down
+- [x] **ANIM-03**: Staggered card animations — service/process cards appear sequentially
+- [x] **ANIM-04**: Hover effects — cards lift, buttons glow on hover
 - [ ] **ANIM-05**: Smooth scrolling — clicking nav links glides to sections
 
 ### Conversion
@@ -80,15 +80,15 @@
 | FOUND-03 | Phase 1 | Complete |
 | FOUND-04 | Phase 2 | Pending |
 | SECT-01 | Phase 2 | Pending |
-| SECT-02 | Phase 3 | Pending |
+| SECT-02 | Phase 3 | Complete |
 | SECT-03 | Phase 3 | Pending |
 | SECT-04 | Phase 4 | Pending |
 | SECT-05 | Phase 4 | Pending |
 | SECT-06 | Phase 4 | Pending |
 | ANIM-01 | Phase 2 | Pending |
-| ANIM-02 | Phase 3 | Pending |
-| ANIM-03 | Phase 3 | Pending |
-| ANIM-04 | Phase 3 | Pending |
+| ANIM-02 | Phase 3 | Complete |
+| ANIM-03 | Phase 3 | Complete |
+| ANIM-04 | Phase 3 | Complete |
 | ANIM-05 | Phase 2 | Pending |
 | CONV-01 | Phase 4 | Pending |
 | CONV-02 | Phase 4 | Pending |

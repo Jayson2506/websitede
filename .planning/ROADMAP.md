@@ -66,7 +66,7 @@ Plans:
 **UI hint**: yes
 
 Plans:
-- [ ] 03-01-PLAN.md — Services section with 3 animated cards, inline SVG icons, and hover effects
+- [x] 03-01-PLAN.md — Services section with 3 animated cards, inline SVG icons, and hover effects
 - [ ] 03-02-PLAN.md — How It Works section with 4 process steps, connectors, and page wiring
 
 ### Phase 4: About, CTA & Contact
@@ -112,6 +112,6 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 |-------|----------------|--------|-----------|
 | 1. Project Foundation | 3/3 | Complete | - |
 | 2. Hero & Navigation | 2/2 | Complete | 2026-03-23 |
-| 3. Services & Process | 0/2 | Not started | - |
+| 3. Services & Process | 1/2 | In Progress|  |
 | 4. About, CTA & Contact | 0/3 | Not started | - |
 | 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
