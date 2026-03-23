@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, type Variants } from "motion/react";
+import { motion, useReducedMotion, type Variants } from "motion/react";
 import { type ReactNode } from "react";
 
 type Direction = "up" | "down" | "left" | "right";
@@ -25,15 +25,20 @@ export function AnimatedSection({
   direction = "up",
   className,
 }: AnimatedSectionProps) {
+  const shouldReduceMotion = useReducedMotion();
   const offset = directionOffset[direction];
 
   const variants: Variants = {
-    hidden: { opacity: 0, x: offset.x, y: offset.y },
+    hidden: shouldReduceMotion
+      ? { opacity: 0 }
+      : { opacity: 0, x: offset.x, y: offset.y },
     visible: {
       opacity: 1,
       x: 0,
       y: 0,
-      transition: { duration: 0.6, delay, ease: "easeOut" },
+      transition: shouldReduceMotion
+        ? { duration: 0 }
+        : { duration: 0.6, delay, ease: "easeOut" },
     },
   };
 
