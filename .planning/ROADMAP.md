@@ -33,7 +33,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [x] 01-01-PLAN.md — Scaffold Next.js, upgrade Tailwind v4, dark theme tokens, cn() utility
-- [ ] 01-02-PLAN.md — AnimatedSection component and verification test page
+- [x] 01-02-PLAN.md — AnimatedSection component and verification test page
 - [ ] 01-03-PLAN.md — Visual verification of all 4 success criteria
 
 ### Phase 2: Hero & Navigation
