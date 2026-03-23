@@ -79,13 +79,12 @@ Plans:
   3. Footer displays company name, navigation links, and copyright
   4. Contact form with name, email, and message fields validates input and submits successfully
   5. "Book a Call" CTA appears in hero, after services, and in the final CTA section (three placements)
-**Plans**: TBD
+**Plans**: 2 plans
 **UI hint**: yes
 
 Plans:
-- [ ] 04-01: TBD
-- [ ] 04-02: TBD
-- [ ] 04-03: TBD
+- [ ] 04-01-PLAN.md — About section and Final CTA banner components with scroll animations
+- [ ] 04-02-PLAN.md — Contact form with Formspree submission, Footer, and page wiring
 
 ### Phase 5: Copy, Responsiveness & Performance
 **Goal**: The site is production-ready with compelling copy, responsive layout across devices, proper SEO metadata, and fast load times
@@ -113,5 +112,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | 1. Project Foundation | 3/3 | Complete | - |
 | 2. Hero & Navigation | 2/2 | Complete | 2026-03-23 |
 | 3. Services & Process | 2/2 | Complete   | 2026-03-23 |
-| 4. About, CTA & Contact | 0/3 | Not started | - |
+| 4. About, CTA & Contact | 0/2 | Not started | - |
 | 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |
