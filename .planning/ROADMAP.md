@@ -112,12 +112,16 @@ Plans:
   2. `.env.local.example` exists with `NEXT_PUBLIC_FORMSPREE_ID=YOUR_FORM_ID` and setup instructions
   3. Browser visual check at 375px, 768px, and 1440px passes (no layout breaks, overflow, or clipping)
   4. Lighthouse performance score measured and documented (target: 90+)
-**Plans**: TBD
+**Plans**: 2 plans
+
+Plans:
+- [ ] 06-01-PLAN.md — Wire Formspree env var into ContactForm.tsx, create .env.local.example, update .gitignore
+- [ ] 06-02-PLAN.md — Lighthouse performance audit and responsive visual verification checkpoint
 
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
@@ -126,4 +130,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | 3. Services & Process | 2/2 | Complete   | 2026-03-23 |
 | 4. About, CTA & Contact | 0/2 | Planned    |  |
 | 5. Copy, Responsiveness & Performance | 1/3 | In Progress|  |
-| 6. Pre-Launch Readiness | 0/TBD | Planned | |
+| 6. Pre-Launch Readiness | 0/2 | Planned | |
