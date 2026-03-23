@@ -1,0 +1,119 @@
+# Roadmap: Velqor Solutions Website
+
+## Overview
+
+This roadmap delivers a cinematic, dark-themed Next.js 15 marketing site for Velqor Solutions. The journey moves from project scaffolding and design tokens, through building each major section with its animations, to final copy polish and performance optimization. Every phase delivers a verifiable, visual increment — the site grows from empty scaffold to conversion-ready marketing page across 5 phases.
+
+## Phases
+
+**Phase Numbering:**
+- Integer phases (1, 2, 3): Planned milestone work
+- Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
+
+Decimal phases appear between their surrounding integers in numeric order.
+
+- [ ] **Phase 1: Project Foundation** - Next.js 15 scaffold with Tailwind dark theme and Framer Motion configured
+- [ ] **Phase 2: Hero & Navigation** - Hero section with entrance animation, sticky nav, smooth scrolling, and primary CTA
+- [ ] **Phase 3: Services & Process** - Services cards and How It Works section with scroll-triggered and staggered animations
+- [ ] **Phase 4: About, CTA & Contact** - About section, final CTA, footer, and working contact form
+- [ ] **Phase 5: Copy, Responsiveness & Performance** - Production-quality copy, full responsiveness, SEO meta, and performance optimization
+
+## Phase Details
+
+### Phase 1: Project Foundation
+**Goal**: A running Next.js 15 dev server with dark theme tokens, Tailwind v4, and Framer Motion ready for component development
+**Depends on**: Nothing (first phase)
+**Requirements**: FOUND-01, FOUND-02, FOUND-03
+**Success Criteria** (what must be TRUE):
+  1. Running `npm run dev` serves a Next.js page with the dark background color applied
+  2. Tailwind utility classes render correctly using CSS-first config with custom dark palette variables
+  3. A test Framer Motion animation (fade-in on load) works without hydration errors
+  4. AnimatedSection reusable wrapper component exists and triggers animation on scroll into view
+**Plans**: TBD
+
+Plans:
+- [ ] 01-01: TBD
+- [ ] 01-02: TBD
+- [ ] 01-03: TBD
+
+### Phase 2: Hero & Navigation
+**Goal**: Visitors land on a compelling hero section with animated headline, working navigation, and a clear "Book a Call" CTA
+**Depends on**: Phase 1
+**Requirements**: FOUND-04, SECT-01, ANIM-01, ANIM-05, CONV-03
+**Success Criteria** (what must be TRUE):
+  1. Hero section displays a bold headline, subheadline, and primary "Book a Call" button above the fold
+  2. Headline and CTA animate in on page load (entrance animation)
+  3. Sticky navigation bar remains visible while scrolling and clicking a nav link smooth-scrolls to the target section
+  4. "Book a Call" CTA button is visually prominent and appears in the hero section
+**Plans**: TBD
+**UI hint**: yes
+
+Plans:
+- [ ] 02-01: TBD
+- [ ] 02-02: TBD
+- [ ] 02-03: TBD
+
+### Phase 3: Services & Process
+**Goal**: Visitors can browse Velqor's three service offerings and understand the engagement process through animated, visually distinct sections
+**Depends on**: Phase 2
+**Requirements**: SECT-02, SECT-03, ANIM-02, ANIM-03, ANIM-04
+**Success Criteria** (what must be TRUE):
+  1. Three service cards display for Workflow Automation, AI Chatbots & Agents, and Data & Reporting with distinct content per card
+  2. How It Works section shows a step-by-step process for how Velqor delivers automation
+  3. Service and process cards animate in sequentially (staggered) as user scrolls into view
+  4. Cards lift on hover and buttons glow on hover
+  5. All scroll-triggered reveal animations fire once when elements enter the viewport
+**Plans**: TBD
+**UI hint**: yes
+
+Plans:
+- [ ] 03-01: TBD
+- [ ] 03-02: TBD
+- [ ] 03-03: TBD
+
+### Phase 4: About, CTA & Contact
+**Goal**: Visitors can learn about Velqor, reach a final conversion prompt, and submit an inquiry through a working contact form
+**Depends on**: Phase 3
+**Requirements**: SECT-04, SECT-05, SECT-06, CONV-01, CONV-02
+**Success Criteria** (what must be TRUE):
+  1. About section tells Velqor's story, mission, and why AI automation matters
+  2. Final CTA section at the bottom of the page presents a clear "Book a Call" prompt
+  3. Footer displays company name, navigation links, and copyright
+  4. Contact form with name, email, and message fields validates input and submits successfully
+  5. "Book a Call" CTA appears in hero, after services, and in the final CTA section (three placements)
+**Plans**: TBD
+**UI hint**: yes
+
+Plans:
+- [ ] 04-01: TBD
+- [ ] 04-02: TBD
+- [ ] 04-03: TBD
+
+### Phase 5: Copy, Responsiveness & Performance
+**Goal**: The site is production-ready with compelling copy, responsive layout across devices, proper SEO metadata, and fast load times
+**Depends on**: Phase 4
+**Requirements**: POLS-01, POLS-02, POLS-03, POLS-04
+**Success Criteria** (what must be TRUE):
+  1. All sections contain compelling, specific copy — no placeholder or lorem ipsum text anywhere
+  2. Site renders cleanly on mobile (375px), tablet (768px), and desktop (1440px) viewports
+  3. Page has proper title, meta description, and OG image tags for social sharing
+  4. Lighthouse performance score is 90+ with lazy-loaded images and lightweight animation bundle
+**Plans**: TBD
+
+Plans:
+- [ ] 05-01: TBD
+- [ ] 05-02: TBD
+- [ ] 05-03: TBD
+
+## Progress
+
+**Execution Order:**
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
+
+| Phase | Plans Complete | Status | Completed |
+|-------|----------------|--------|-----------|
+| 1. Project Foundation | 0/3 | Not started | - |
+| 2. Hero & Navigation | 0/3 | Not started | - |
+| 3. Services & Process | 0/3 | Not started | - |
+| 4. About, CTA & Contact | 0/3 | Not started | - |
+| 5. Copy, Responsiveness & Performance | 0/3 | Not started | - |

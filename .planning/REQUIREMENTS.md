@@ -96,13 +96,13 @@
 | POLS-01 | Phase 5 | Pending |
 | POLS-02 | Phase 5 | Pending |
 | POLS-03 | Phase 5 | Pending |
-| POLS-04 | Phase 2–4 | Pending |
+| POLS-04 | Phase 5 | Pending |
 
 **Coverage:**
 - v1 requirements: 22 total
 - Mapped to phases: 22
-- Unmapped: 0 ✓
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-23*
-*Last updated: 2026-03-23 after initial definition*
+*Last updated: 2026-03-23 after roadmap creation*
