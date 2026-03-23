@@ -48,14 +48,15 @@ Exceptions: Nav bar height is 64px (3xl) to give the sticky bar enough presence.
 | Role | Size | Weight | Line Height | Phase 2 Usage |
 |------|------|--------|-------------|---------------|
 | Eyebrow | 14px (`text-sm`) | 400 | 1.5 | Eyebrow label above headline ("AI AUTOMATION AGENCY") |
-| Body | 18px (`text-lg`) | 400 | 1.6 | Subheadline text, nav links |
+| Body | 16px (`text-base`) | 400 | 1.5 | Nav links, CTA button label, subheadline text |
 | Heading | 20px (`text-xl`) | 700 | 1.2 | Velqor wordmark in nav |
 | Display | 56px (`text-5xl` mobile) / 72px (`text-7xl` desktop) | 700 | 1.1 | Hero headline |
 
 Notes:
 - Eyebrow uses `tracking-widest uppercase` for small-caps effect (D-03)
-- Nav links use 16px (`text-base`) weight 400 as a sub-variant of Body
-- CTA button label uses 16px (`text-base`) weight 600
+- Subheadline uses Body size (16px, `text-base`) weight 400
+- CTA button label uses Body size (16px, `text-base`) weight 700
+- Nav links use Body size (16px, `text-base`) weight 400
 
 ---
 
@@ -93,7 +94,7 @@ Accent reserved for:
 | Scroll detection | `useEffect` + `scroll` event listener, threshold at `scrollY > 0` |
 | Wordmark | "Velqor" in Geist, 20px, weight 700, `text-foreground` |
 | Nav links | Services, Process, About, Contact -- `text-base` weight 400, `text-foreground` with `hover:text-accent-light` transition |
-| Nav CTA | "Book a Call" button -- same style as hero CTA but smaller (padding `8px 16px`, `text-sm` weight 600) |
+| Nav CTA | "Book a Call" button -- same style as hero CTA but smaller (padding `8px 16px`, `text-sm` weight 700) |
 | All links | `href="#services"`, `#process`, `#about`, `#contact` with smooth scroll |
 | Mobile | Hamburger icon at `md` breakpoint; slide-down menu with links stacked vertically; full mobile polish deferred to Phase 5 |
 
@@ -107,8 +108,8 @@ Accent reserved for:
 | Background | `radial-gradient(ellipse at 50% 40%, #7c3aed33 0%, transparent 70%)` behind the text stack |
 | Eyebrow | "AI AUTOMATION AGENCY" -- `text-accent-light text-sm tracking-widest uppercase` |
 | Headline | Display size, weight 700, `text-foreground`, max-width `max-w-4xl` |
-| Subheadline | Body size (18px), weight 400, `text-muted`, max-width `max-w-2xl`, `mt-6` |
-| CTA Button | "Book a Call" -- `bg-accent text-foreground font-semibold px-8 py-4 rounded-lg` with hover glow |
+| Subheadline | Body size (16px), weight 400, `text-muted`, max-width `max-w-2xl`, `mt-6` |
+| CTA Button | "Book a Call" -- `bg-accent text-foreground font-bold px-8 py-4 rounded-lg` with hover glow |
 | CTA gap | `mt-10` below subheadline |
 | CTA hover | `hover:shadow-[0_0_24px_rgba(167,139,250,0.4)]` transition-shadow duration-300 |
 | Scroll indicator | Chevron at `bottom-8`, `text-muted`, Framer Motion `animate={{ y: [0, 8, 0] }}` with `transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}` |
@@ -198,11 +199,13 @@ No component registry is used in this project. All components are hand-built wit
 |-------------|----------------|
 | Nav landmark | `<nav>` element with `aria-label="Main navigation"` |
 | Hero landmark | `<section>` with `aria-label="Hero"` or `<main>` |
-| CTA contrast | White text on `#7c3aed` -- WCAG AA large text (ratio 4.63:1). Button text is 16px semibold, qualifies as large text. |
+| CTA contrast | White text on `#7c3aed` -- WCAG AA large text (ratio 4.63:1). Button text is 16px bold, qualifies as large text. |
 | Skip link | Not required for single-page site with nav-to-section smooth scroll |
 | Scroll indicator | `aria-hidden="true"` (decorative) with adjacent `sr-only` text "Scroll down" |
 | Reduced motion | Respect `prefers-reduced-motion: reduce` -- disable AnimatedSection transitions and scroll indicator bounce |
 | Focus visible | All interactive elements show visible focus ring (`outline-accent`) |
+| Mobile hamburger (open) | `aria-label="Open navigation menu"` when menu is closed |
+| Mobile hamburger (close) | `aria-label="Close navigation menu"` when menu is open |
 
 ---
 
