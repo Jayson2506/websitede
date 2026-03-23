@@ -67,6 +67,8 @@ export function Nav() {
           aria-label={
             mobileOpen ? "Close navigation menu" : "Open navigation menu"
           }
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-menu"
         >
           {mobileOpen ? (
             <svg
@@ -99,7 +101,7 @@ export function Nav() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-background/95 backdrop-blur-md border-b border-border px-6 py-4">
+        <div id="mobile-menu" className="md:hidden bg-background/95 backdrop-blur-md border-b border-border px-6 py-4">
           {navLinks.map((link) => (
             <a
               key={link.href}
