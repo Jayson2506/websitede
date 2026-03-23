@@ -12,7 +12,10 @@ Drive qualified leads to book a discovery call — every design and copy decisio
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] Hero section — bold headline, subheadline, and "Book a Call" CTA above the fold (Validated in Phase 2: Hero & Navigation)
+- [x] Scroll-triggered animations — elements animate in as user scrolls (Framer Motion) (Validated in Phase 2: Hero & Navigation)
+- [x] Dark & futuristic visual theme — deep blacks, neon accents, premium AI aesthetic (Validated in Phase 1: Project Foundation)
+- [x] Next.js project setup — with Framer Motion and Tailwind CSS (Validated in Phase 1: Project Foundation)
 
 ### Active
 
@@ -74,4 +77,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-23 after initialization*
+*Last updated: 2026-03-23 — Phase 2 complete (hero + navigation live, human-verified)*
