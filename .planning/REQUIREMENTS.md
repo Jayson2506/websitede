@@ -38,8 +38,8 @@
 ### Polish
 
 - [ ] **POLS-01**: Fully responsive layout — mobile, tablet, and desktop
-- [ ] **POLS-02**: SEO meta tags — page title, description, and OG image for social sharing
-- [ ] **POLS-03**: Performance optimization — fast load, lazy-loaded images, lightweight animations
+- [x] **POLS-02**: SEO meta tags — page title, description, and OG image for social sharing
+- [x] **POLS-03**: Performance optimization — fast load, lazy-loaded images, lightweight animations
 - [ ] **POLS-04**: Compelling copy written throughout — no placeholder text
 
 ## v2 Requirements
@@ -94,8 +94,8 @@
 | CONV-02 | Phase 4 | Complete |
 | CONV-03 | Phase 2 | Pending |
 | POLS-01 | Phase 5 | Pending |
-| POLS-02 | Phase 5 | Pending |
-| POLS-03 | Phase 5 | Pending |
+| POLS-02 | Phase 5 | Complete |
+| POLS-03 | Phase 5 | Complete |
 | POLS-04 | Phase 5 | Pending |
 
 **Coverage:**
