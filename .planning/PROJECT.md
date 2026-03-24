@@ -2,7 +2,9 @@
 
 ## What This Is
 
-A cinematic, dark-themed marketing website for Velqor Solutions — an AI automation agency helping businesses eliminate repetitive work through workflow automation, AI chatbots, and data/reporting automation. Built with Next.js and Framer Motion, the site uses scroll-triggered animations to create a premium, futuristic feel that positions Velqor as a high-end AI partner.
+A cinematic, dark-themed marketing website for Velqor Solutions — an AI automation agency helping businesses eliminate repetitive work through workflow automation, AI chatbots, and data/reporting automation. Built with Next.js 16 and Framer Motion, the site uses scroll-triggered animations to create a premium, futuristic feel that positions Velqor as a high-end AI partner.
+
+**Current State:** v1.0 shipped. Full single-page marketing site is live-ready — all sections built, responsive at 375px/768px/1440px, SEO metadata in place, contact form wired to Formspree env var.
 
 ## Core Value
 
@@ -12,38 +14,44 @@ Drive qualified leads to book a discovery call — every design and copy decisio
 
 ### Validated
 
-- [x] Hero section — bold headline, subheadline, and "Book a Call" CTA above the fold (Validated in Phase 2: Hero & Navigation)
-- [x] Scroll-triggered animations — elements animate in as user scrolls (Framer Motion) (Validated in Phase 2: Hero & Navigation)
-- [x] Dark & futuristic visual theme — deep blacks, neon accents, premium AI aesthetic (Validated in Phase 1: Project Foundation)
-- [x] Next.js project setup — with Framer Motion and Tailwind CSS (Validated in Phase 1: Project Foundation)
+- ✓ Next.js project setup — with Framer Motion and Tailwind CSS — v1.0
+- ✓ Dark & futuristic visual theme — deep blacks, neon accents, premium AI aesthetic — v1.0
+- ✓ Hero section — bold headline, subheadline, and "Book a Call" CTA above the fold — v1.0
+- ✓ Scroll-triggered animations — elements animate in as user scrolls (Framer Motion) — v1.0
+- ✓ Sticky navigation with smooth scroll to page sections — v1.0
+- ✓ Services section — three cards: Workflow Automation, AI Chatbots & Agents, Data & Reporting — v1.0
+- ✓ How It Works section — step-by-step process showing how Velqor delivers automation — v1.0
+- ✓ About section — Velqor story, mission, and who we are — v1.0
+- ✓ Final CTA section — repeated call-to-action at bottom of page — v1.0
+- ✓ Footer — company name, navigation links, copyright — v1.0
+- ✓ Contact form with name, email, and message fields — v1.0
+- ✓ Form submission sends inquiry via Formspree (env-var driven, no hardcoded ID) — v1.0
+- ✓ Book a Call CTA — visible in hero, nav, and final CTA section — v1.0
+- ✓ Responsive design — works cleanly on mobile (375px), tablet (768px), and desktop (1440px) — v1.0
+- ✓ SEO meta tags — page title, description, and OG image for social sharing — v1.0
+- ✓ Performance optimization — fast load, lightweight animations, clean build — v1.0
+- ✓ Compelling copy written throughout — no placeholder text — v1.0
 
 ### Active
 
-- [ ] Hero section — bold headline, subheadline, and "Book a Call" CTA above the fold
-- [x] Services section — three service pillars: Workflow Automation, AI Chatbots & Agents, Data & Reporting (Validated in Phase 3: Services & Process)
-- [x] About section — Velqor's story, mission, and why AI automation matters for businesses (Validated in Phase 4: About, CTA, Contact & Footer)
-- [ ] Scroll-triggered animations — elements animate in as user scrolls (Framer Motion)
-- [ ] Dark & futuristic visual theme — deep blacks, neon accents, premium AI aesthetic
-- [x] Compelling copy written throughout — no placeholder text, real copy for Velqor (Validated in Phase 5: Copy, Responsiveness & Performance)
-- [x] Book a call CTA — clear, repeated call-to-action to schedule a discovery call (Validated in Phase 4: About, CTA, Contact & Footer)
-- [x] Responsive design — works cleanly on mobile and desktop (Validated in Phase 5: Copy, Responsiveness & Performance)
-- [ ] Next.js project setup — with Framer Motion and Tailwind CSS
+*(None — fresh slate for v1.1)*
 
 ### Out of Scope
 
-- Social proof / testimonials — no client history yet; add in future milestone
+- Social proof / testimonials — no client history yet; candidate for v1.1 once Velqor gets early clients
 - Blog or content section — keep focus on conversion, not content
 - User accounts / login — not a SaaS product
 - WebGL / Three.js 3D — scroll animations deliver the feel without the complexity
+- Inline "after services" CTA — Nav CTA satisfies CONV-03 for v1.0; dedicated inline block is a v1.1 conversion enhancement
 
 ## Context
 
-- Business: Velqor Solutions — AI automation agency, appears to be early-stage / new brand
+- Business: Velqor Solutions — AI automation agency, early-stage / new brand
 - Brand name: "Velqor" — sounds tech-forward and distinctive
 - Services: Workflow Automation, AI Chatbots & Agents, Data & Reporting Automation
 - Target audience: Business owners and operators who want to save time through AI
-- Copy: Generated from scratch — no existing content provided
-- User preference: Interactive mode — wants to review and approve before things are locked in
+- Codebase: ~958 LOC TypeScript/CSS, Next.js 16 App Router, Tailwind v4 CSS-first, Framer Motion
+- Deployment: Requires `NEXT_PUBLIC_FORMSPREE_ID` env var set before contact form goes live
 
 ## Constraints
 
@@ -55,20 +63,18 @@ Drive qualified leads to book a discovery call — every design and copy decisio
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Scroll animations over WebGL | Delivers premium feel without Three.js complexity | — Pending |
-| Interactive approval mode | User wants to review/edit before anything is finalized | — Pending |
-| Next.js over plain HTML | SEO benefits, component structure, easy to expand later | — Pending |
+| Scroll animations over WebGL | Delivers premium feel without Three.js complexity | ✓ Good — smooth, lightweight, no hydration issues |
+| Interactive approval mode | User wants to review/edit before anything is finalized | ✓ Good — caught copy issues early |
+| Next.js over plain HTML | SEO benefits, component structure, easy to expand later | ✓ Good — App Router, metadata API, static export all clean |
+| Tailwind v4 CSS-first config | create-next-app shipped v4 by default — no migration needed | ✓ Good — custom tokens via CSS vars, no config.js |
+| AnimatedSection reusable wrapper | Single component for all scroll reveals with delay/stagger | ✓ Good — used across all 8 sections |
+| ServiceCard icon typed as ReactNode | Allows pre-rendered JSX icon with className at instantiation | ✓ Good — clean pattern, no prop drilling |
+| Nav CTA as second "Book a Call" placement | Nav is always visible, satisfies CONV-03 "after services" intent | ✓ Acceptable for v1.0 — explicit inline post-services CTA is v1.1 |
+| Formspree env var (not hardcoded) | Avoids credentials in code, works across environments | ✓ Good — .env.local.example documents setup |
 
 ## Evolution
 
 This document evolves at phase transitions and milestone boundaries.
-
-**After each phase transition** (via `/gsd:transition`):
-1. Requirements invalidated? → Move to Out of Scope with reason
-2. Requirements validated? → Move to Validated with phase reference
-3. New requirements emerged? → Add to Active
-4. Decisions to log? → Add to Key Decisions
-5. "What This Is" still accurate? → Update if drifted
 
 **After each milestone** (via `/gsd:complete-milestone`):
 1. Full review of all sections
@@ -77,4 +83,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-24 — Phase 6 complete (contact form wired to Formspree env var, .env.local.example created, responsive layout browser-verified at 375px/768px/1440px, Lighthouse measurement documented — milestone v1.0 complete)*
+*Last updated: 2026-03-24 after v1.0 milestone — full single-page marketing site shipped*
