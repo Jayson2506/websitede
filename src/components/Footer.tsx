@@ -5,16 +5,16 @@ export function Footer() {
         <p className="text-xl font-bold text-foreground">Velqor</p>
 
         <nav aria-label="Footer navigation" className="mt-6 flex flex-wrap justify-center gap-6">
-          <a href="#services" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
+          <a href="/#services" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
             Services
           </a>
-          <a href="#process" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
+          <a href="/#process" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
             Process
           </a>
-          <a href="#about" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
+          <a href="/#about" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
             About
           </a>
-          <a href="#contact" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
+          <a href="/#contact" className="text-sm text-muted hover:text-foreground transition-colors duration-200">
             Contact
           </a>
         </nav>

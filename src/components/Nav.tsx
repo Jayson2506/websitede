@@ -4,10 +4,10 @@ import { useState, useEffect } from "react";
 import { cn } from "@/lib/cn";
 
 const navLinks = [
-  { label: "Services", href: "#services" },
-  { label: "Process", href: "#process" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Services", href: "/#services" },
+  { label: "Process", href: "/#process" },
+  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export function Nav() {
@@ -33,7 +33,7 @@ export function Nav() {
       <div className="max-w-6xl mx-auto h-full flex items-center justify-between px-6 md:px-8">
         {/* Wordmark */}
         <a
-          href="#"
+          href="/"
           className="text-xl font-bold text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           Velqor
@@ -54,7 +54,7 @@ export function Nav() {
 
         {/* Desktop CTA */}
         <a
-          href="#contact"
+          href="/#contact"
           className="hidden md:inline-block bg-accent text-foreground text-sm font-bold px-4 py-2 rounded-lg hover:shadow-[0_0_24px_rgba(167,139,250,0.4)] transition-shadow duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-light active:scale-[0.98]"
         >
           Book a Call
@@ -113,7 +113,7 @@ export function Nav() {
             </a>
           ))}
           <a
-            href="#contact"
+            href="/#contact"
             className="block mt-4 bg-accent text-foreground text-sm font-bold px-4 py-3 rounded-lg text-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-light active:scale-[0.98]"
             onClick={() => setMobileOpen(false)}
           >
