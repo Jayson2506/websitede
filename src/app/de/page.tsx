@@ -1,4 +1,5 @@
 import { HeroDe } from "@/components/de/HeroDe";
+import { ResultsDe } from "@/components/de/ResultsDe";
 import { ServicesDe } from "@/components/de/ServicesDe";
 import { ProcessDe } from "@/components/de/ProcessDe";
 import { AboutDe } from "@/components/de/AboutDe";
@@ -11,6 +12,7 @@ export default function HomeDe() {
     <>
       <main>
         <HeroDe />
+        <ResultsDe />
         <ServicesDe />
         <ProcessDe />
         <AboutDe />

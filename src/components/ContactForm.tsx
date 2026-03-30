@@ -67,7 +67,7 @@ export function ContactForm() {
           <h2 className="text-4xl md:text-5xl font-bold text-foreground text-center mt-4">
             Start a Conversation
           </h2>
-          <p className="text-base text-muted text-center mt-4 max-w-2xl mx-auto">
+          <p className="text-lg text-muted text-center mt-4 max-w-2xl mx-auto leading-relaxed">
             Tell us about your project and we&apos;ll respond within 24 hours with a
             plan to move forward.
           </p>
@@ -81,9 +81,9 @@ export function ContactForm() {
                 <p className="text-base text-muted mt-2">Thanks — we&apos;ll be in touch soon.</p>
               </div>
             ) : (
-              <form className="space-y-4" onSubmit={handleSubmit} noValidate>
+              <form className="space-y-5" onSubmit={handleSubmit} noValidate>
                 <div>
-                  <label htmlFor="contact-name" className="block text-sm font-bold text-foreground">
+                  <label htmlFor="contact-name" className="block text-sm font-medium text-foreground">
                     Name
                   </label>
                   <input
@@ -111,7 +111,7 @@ export function ContactForm() {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-email" className="block text-sm font-bold text-foreground">
+                  <label htmlFor="contact-email" className="block text-sm font-medium text-foreground">
                     Email
                   </label>
                   <input
@@ -139,7 +139,7 @@ export function ContactForm() {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-message" className="block text-sm font-bold text-foreground">
+                  <label htmlFor="contact-message" className="block text-sm font-medium text-foreground">
                     Message
                   </label>
                   <textarea

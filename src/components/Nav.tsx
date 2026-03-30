@@ -34,7 +34,7 @@ export function Nav() {
         {/* Wordmark */}
         <a
           href="/"
-          className="text-xl font-bold text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          className="text-xl font-bold gradient-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           Velqor
         </a>
@@ -45,7 +45,7 @@ export function Nav() {
             <a
               key={link.href}
               href={link.href}
-              className="text-base text-foreground hover:text-accent-light transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              className="text-sm text-muted hover:text-foreground transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               {link.label}
             </a>

@@ -67,7 +67,7 @@ export function ContactFormDe() {
           <h2 className="text-4xl md:text-5xl font-bold text-foreground text-center mt-4">
             Gespräch beginnen
           </h2>
-          <p className="text-base text-muted text-center mt-4 max-w-2xl mx-auto">
+          <p className="text-lg text-muted text-center mt-4 max-w-2xl mx-auto leading-relaxed">
             Erzählen Sie uns von Ihrem Projekt – wir melden uns innerhalb von 24
             Stunden mit einem konkreten Plan.
           </p>
@@ -81,9 +81,9 @@ export function ContactFormDe() {
                 <p className="text-base text-muted mt-2">Danke – wir melden uns in Kürze.</p>
               </div>
             ) : (
-              <form className="space-y-4" onSubmit={handleSubmit} noValidate>
+              <form className="space-y-5" onSubmit={handleSubmit} noValidate>
                 <div>
-                  <label htmlFor="contact-name" className="block text-sm font-bold text-foreground">
+                  <label htmlFor="contact-name" className="block text-sm font-medium text-foreground">
                     Name
                   </label>
                   <input
@@ -111,7 +111,7 @@ export function ContactFormDe() {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-email" className="block text-sm font-bold text-foreground">
+                  <label htmlFor="contact-email" className="block text-sm font-medium text-foreground">
                     E-Mail
                   </label>
                   <input
@@ -139,7 +139,7 @@ export function ContactFormDe() {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-message" className="block text-sm font-bold text-foreground">
+                  <label htmlFor="contact-message" className="block text-sm font-medium text-foreground">
                     Nachricht
                   </label>
                   <textarea
